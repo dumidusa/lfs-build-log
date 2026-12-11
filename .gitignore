@@ -1,0 +1,4 @@
+build-output/
+*.tar.*
+*.tgz
+sources/
