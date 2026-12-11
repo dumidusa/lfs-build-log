@@ -71,6 +71,9 @@ TARGET   SOURCE    FSTYPE OPTIONS
 
 ## What I learned
 
+Full simple explanations: [docs/linux-basics.md](../docs/linux-basics.md)
+
+- I used **cfdisk** (the book says "cfdisk or fdisk") because it has menus.
 - Disks are files in `/dev` (`/dev/vda`, partition `/dev/vda1`). `mkfs` goes on the **partition**, not the whole disk.
 - `mount` only lasts until reboot. `/etc/fstab` makes it permanent. Test fstab with `umount` + `mount -a` **before** rebooting.
 - `nofail`: if the LFS disk is ever missing, Ubuntu still boots instead of dropping to emergency mode. The trade-off: `/mnt/lfs` is silently empty, so check `findmnt $LFS` before building.

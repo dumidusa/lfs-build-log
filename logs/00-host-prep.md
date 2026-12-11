@@ -53,6 +53,7 @@ Full result: [docs/host-setup.md](../docs/host-setup.md)
 
 ## What I learned
 
+- Ubuntu points `/bin/sh` to **dash**. LFS needs bash, so `sudo ln -sf bash /bin/sh` makes `/bin/sh` point to bash. Details: [docs/linux-basics.md](../docs/linux-basics.md#4-ubuntu-uses-dash-for-binsh-lfs-needs-bash)
 - The book is x86_64-only. Check `uname -m` before anything else.
 - New Ubuntu releases replace GNU tools with Rust rewrites (uutils). For LFS, a host with GNU tools is the easier path.
 - Emulating x86_64 on a Mac is slow: the Ubuntu security-updates step alone took 30+ minutes. Builds will be slow too.

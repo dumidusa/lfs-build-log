@@ -58,4 +58,5 @@ Reboot into my own Linux
 
 ## What I learned
 
-See [docs/lessons.md](docs/lessons.md).
+- [docs/linux-basics.md](docs/linux-basics.md): the Linux file system, /dev names, cfdisk, dash vs bash, chown and chmod, explained simply
+- [docs/lessons.md](docs/lessons.md): short lessons from each stage
