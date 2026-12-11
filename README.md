@@ -4,15 +4,15 @@ My build of **Linux From Scratch 13.1 (systemd)** on an Ubuntu host, logged step
 
 - **Book:** [LFS 13.1 systemd](https://www.linuxfromscratch.org/lfs/) (released 2026-09-01)
 - **Toolchain built:** GCC 16.2.0, Binutils 2.47, Glibc 2.44, Linux 7.1.8
-- **Host:** Ubuntu (VM) · 4 cores · 8 GB RAM · 30 GB disk for LFS
+- **Host:** Ubuntu 24.04.3 LTS in UTM (emulated x86_64 on a Mac) · 8 cores · 8 GB RAM · 50 GB disk for LFS ([details](docs/host-setup.md))
 - **Goal:** boot my own Linux system that I compiled from source code
 
 ## Progress
 
 | # | Stage | Book chapter | Status | Time | Log |
 |---|-------|--------------|--------|------|-----|
-| 0 | Host prep (Ubuntu + tools) | Ch 2.2 | Not started | | [00](logs/00-host-prep.md) |
-| 1 | Partition and mount | Ch 2.4 – 2.7 | Not started | | [01](logs/01-partition.md) |
+| 0 | Host prep (Ubuntu + tools) | Ch 2.2 | Done | 2026-12-07 → 12-11 | [00](logs/00-host-prep.md) |
+| 1 | Partition and mount | Ch 2.4 – 2.7 | Done | 2026-12-12 | [01](logs/01-partition.md) |
 | 2 | Download sources | Ch 3 | Not started | | [02](logs/02-sources.md) |
 | 3 | Final prep (dirs, lfs user) | Ch 4 | Not started | | [03](logs/03-final-prep.md) |
 | 4 | Cross toolchain | Ch 5 | Not started | | [04](logs/04-cross-toolchain.md) |
